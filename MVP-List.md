@@ -44,7 +44,16 @@
 * Multi-person dm will be named after the username that was messaged to 
 ## 7. Production READMe (01/28/2021)
 ### Bonus: Search Messages
+* Search Bar will be placed on top of the site
+* User will be able to search thru messages, channels, people
+1. Messages
+* User will input a word in the searchbar, when user presses enter, all the words that have been included in a message will pop up.
+2. Channel
+* User will be able to search for channels in searchbar. When a user inputs a channel name, user will be redirected to that channel
+3. People
+* User will be able to search for people. When a user inputs a persons name, they will automatically create a DM 
 ### Bonus: Notifications
+* User will be notified in the tabs and next to the channels or messages when there is a @____ or a @username
 
 ### Questions: 
 1. Will I be making workspaces for each user?
