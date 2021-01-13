@@ -4,19 +4,18 @@ GET / StaticPagesController#root
 ```
 # API Endpoints
 * ### Users
-User is able to go to Channels
+User and Channels 
 ```
 ```
-User is able to go to messages (DM)
-```
-```
-User is able to deactivate account
+User and Messages 
 ```
 ```
 * ### Channel
+Channel and User
 ```
 ```
 
 * ### Message
+Message and User
 ```
 ```
