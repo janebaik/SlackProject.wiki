@@ -16,7 +16,7 @@
 | message     | string     | not null              |
 | emojis      | integer    |                       |
 | username_id | integer    | not null              |
-| time_stamp    | datetime   | not nul               |
+| time_stamp  | datetime   | not nul               |
 
 * has_many_association: user_id (link between message and users) 
  > * one user can have many messages associated with them 
@@ -33,6 +33,7 @@
 | statusPublic| boolean    | not null              |
 | username_id | id         | not null, indexed     |
 | message_id  | id         | not null, indexed     |
+| date_time   | datetime   | not nul               |
 
 * has_many_association: user_id (link between channels and users)
  > * one user can have many channels associated with them 
@@ -44,7 +45,7 @@
 | id            | integer    | not null, primary key |
 | directmessage | string     | not null              |
 | username_id   | integer    | not null              |
-| time_stamp    | datetime   | not nul               |
+
 
 * has_many_association: user_id (link between channels and users)
  > * one user can have many direct messages associated with them 
