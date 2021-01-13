@@ -51,3 +51,5 @@ GET / StaticPagesController#root
 |-----------|------------------------------|---------|-----------------------------------------|
 | POST      | ```/api/emojis```            | index   | adds emojis                             |
 | DELETE    | ```/api/emojis/:id```        | destroy | removes emojis                          |
+
+* Note: emoji doesnt need a get, it comes with message
