@@ -4,9 +4,9 @@
         users: {
             1: {
                 id: 1,
-                username: "janeB",
+                userName: "janeB",
                 email: "jane@gmail.com",
-                defaultImage: "images_url_path",
+                userImage: "images_url_path",
                 message: [1,2,3],
                 nameChannel: "general",
                 directmessage: "Megan McNulty"
