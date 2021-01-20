@@ -1,7 +1,7 @@
 ##  Users
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
-| user_id         | integer   | not null, primary key |
+| id              | integer   | not null, primary key |
 | username        | string    | not null, unique      |
 | email           | string    | not null, unique      |
 | password_digest | string    | not null              |
@@ -14,7 +14,7 @@
 ## Channels
 | column name  | data type  | details               |
 |--------------|------------|-----------------------|
-| channel_id   | integer    | not null, primary key |
+| id           | integer    | not null, primary key |
 | name         | string     | not null, unique      |
 | status_public| boolean    | not null              |
 | topic        | string     | not null              |
@@ -34,7 +34,7 @@
 ## Direct Message
 | column name      | data type  | details               |
 |------------------|------------|-----------------------|
-| direct_message_id| integer    | not null, primary key |
+|  id              | integer    | not null, primary key |
 | name             | string     | not null              |
 | created_at       | datetime   | not null, unique      |
 | updated_at       | datetime   | not null, unique      |
@@ -54,7 +54,7 @@
 ## Message
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
-| message_id  | integer    | not null, primary key |
+| id          | integer    | not null, primary key |
 | message     | string     | not null              |
 | username_id | integer    | not null, index       |
 | created_at  | datetime   | not null, unique      |
