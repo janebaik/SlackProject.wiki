@@ -20,6 +20,7 @@
 | topic        | string     | not null              |
 | created_at   | datetime   | not null, unique      |
 | updated_at   | datetime   | not null, unique      |
+| author_id    | id         | indexed               |
 | username_id  | id         | not null, indexed     |
 | message_id   | id         | not null, indexed     |
 
@@ -52,13 +53,15 @@
 **note: Photos, files, videos will be covered will ActiveStorage**
 
 ## Message
-| column name | data type  | details               |
-|-------------|------------|-----------------------|
-| id          | integer    | not null, primary key |
-| message     | string     | not null              |
-| username_id | integer    | not null, index       |
-| created_at  | datetime   | not null, unique      |
-| updated_at  | datetime   | not null, unique      |
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| message          | string    | not null              |
+| username_id      | integer   | not null, index       |
+| messageable_id   | bigint    | index                 |
+| messageable_type | string    | index                 |
+| created_at       | datetime  | not null, unique      |
+| updated_at       | datetime  | not null, unique      |
 
 * has_many_association: user_id
  > * one user can have many messages associated with them 
