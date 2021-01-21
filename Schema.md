@@ -21,12 +21,7 @@
 | created_at   | datetime   | not null              |
 | updated_at   | datetime   | not null              |
 | author_id    | id         | indexed               |
-| user_id      | id         | not null, indexed     |
 | message_id   | id         |  not null, indexed    |
-
-* belongs_to: user_id 
- > * one user can have many channels associated with them 
- > * one channel cannot have multiple of same users 
 
 * belongs_to: author_id
  > * one user can delete/rename channels 
@@ -35,22 +30,29 @@
  > * Many messages to one channel
  > * Messages have one channel own (one message cannot have many channels)  
 
+### Users and Channels Join Table
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| user_id     | integer   | not null, unique indexed |
+| channel_id  | integer   | not null, unique indexed |
+
 ## Direct Message
 | column name      | data type  | details               |
 |------------------|------------|-----------------------|
 |  id              | integer    | not null, primary key |
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
-| username_id      | integer    | not null, indexed     |
 | message_id       | id         | not null, indexed     |
-
-* belongs_to: user_id 
- > * one user can have many direct messages associated with them 
- > * one direct message cannot have multiple of same users 
 
 * has_many_polymorphic: message_id 
  > * Many messages to one DM
  > * Messages have one DM own (one message cannot have many DM)  
+
+### Users and Direct Message Join Table
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| user_id     | integer   | not null, unique indexed |
+| message_id  | integer   | not null, unique indexed |
 
 **note: Photos, files, videos will be covered will ActiveStorage**
 
