@@ -30,7 +30,7 @@ also able to see all features of sites (live chat, channels, direct messages/tea
 * Users are able to reply to messages, save messages, edit messages, delete messages
 * Users are able to see other User's messages, their replies to messages
 * Live Chat will update "live", meaning it will be able to update without refreshing the page
-* All Messages will have these attributes attached to them: default pictures, username, timestamps, message
+* All Messages will have these attributes attached to them: username, timestamps, message
 ## 5. Direct Message (01/26/2021, 1 day)
 * Users will be able to create unlimited direct message to anyone in the db
 * Users will have to type the name of the person 
@@ -46,11 +46,7 @@ also able to see all features of sites (live chat, channels, direct messages/tea
   * Multi-person dm will also have the same info icon as channels
   * Multi-person dm will be named after the username that was messaged to 
   * Users cannot be added to a DM after it is created 
-* Teams
-  * Team authors are users who created Team
-  * Team authors are able to add Users in the creation of the team. 
-  * Users will not able to be added after a team is created
-NOTE: I have tried to use the functionality for adding teammates but it was not possible so I do not know the difference between teams and Multiperson DM. I have also tried to research it but could not find any info....
+
 ## 7. Production READMe (01/28/2021)
 ### Bonus: Search Messages
 * Search Bar will be placed on top of the site
@@ -62,6 +58,3 @@ NOTE: I have tried to use the functionality for adding teammates but it was not 
 * Making a Slack Assistant chat box. This chat box will have pre-determined user-inputs_
 ### Bonus: LiveChat
 * Users will be able to use reactions on each messages
-
-### Questions: 
-1. Will I be making workspaces for each user?
