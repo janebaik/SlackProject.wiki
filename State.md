@@ -53,18 +53,21 @@
         channel: {
             1: {
                 id: 1,
-                nameChannel: "general",
-                statusPublic: "true"
+                name: "general",
+                status_public: "true"
+                authorId: [1],
                 userId: [1,2,3],
                 messageId: [1,2],
  
             },
             2: {
                 id: 2,
-                nameChannel: "privateChannel",
-                statusPublic: "false",
-                userId: [1,2]   //(only those who are added)
-                messageId: []
+                name: "private",
+                status_public: "false"
+                authorId: [1],
+                userId: [1,2,3],
+                messageId: 
+ 
             }
         },
 
