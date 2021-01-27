@@ -4,11 +4,11 @@
         users: {
             1: {
                 id: 1,
-                userName: "janeB",
+                username: "janeB",
                 email: "jane@gmail.com",
                 userImage: "images_url_path",
                 message: [1,2,3],
-                nameChannel: "general",
+                name_channel: "general",
                 directMessageId: [1]
             }, 
             2: {
@@ -17,7 +17,7 @@
                 email: "shawn@gmail.com",
                 defaultImage: null, (but a default avatar will be added, so the value will not actually be null)
                 message: [],
-                nameChannel: "general",
+                nam_channel: "general",
                 directMessageId: []
             }
         }
