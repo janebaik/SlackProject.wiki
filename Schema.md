@@ -17,7 +17,8 @@
 | id           | integer    | not null, primary key |
 | name         | string     | not null, unique      |
 | status_public| boolean    | not null              |
-| topic        | string     | not null              |
+| topic        | text       |                       |
+| description  | text       |                       |
 | created_at   | datetime   | not null              |
 | updated_at   | datetime   | not null              |
 | author_id    | id         | indexed               |
