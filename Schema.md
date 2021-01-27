@@ -22,7 +22,8 @@
 | created_at   | datetime   | not null              |
 | updated_at   | datetime   | not null              |
 | author_id    | id         | indexed               |
-| message_id   | id         |  not null, indexed    |
+| user_id      | id         | indexed               |
+| message_id   | id         | not null, indexed    |
 
 * belongs_to: author_id
  > * one user can delete/rename channels 
