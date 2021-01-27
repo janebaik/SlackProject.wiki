@@ -57,7 +57,7 @@
                 status_public: "true"
                 topic: null,
                 description: null,
-                authorId: [1],
+                authorId: 1,
                 userId: [1,2,3],
                 messageId: [1,2],
  
@@ -68,9 +68,9 @@
                 status_public: "false"
                 topic: "General Meep",
                 description: "Hey friends Welcome to my Generals!",
-                authorId: [1],
+                authorId: 1,
                 userId: [1,2,3],
-                messageId: 
+                messageId: []
  
             }
         },
