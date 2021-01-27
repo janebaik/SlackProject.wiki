@@ -53,8 +53,10 @@
         channel: {
             1: {
                 id: 1,
-                name: "general",
+                name: "General",
                 status_public: "true"
+                topic: null,
+                description: null,
                 authorId: [1],
                 userId: [1,2,3],
                 messageId: [1,2],
@@ -62,8 +64,10 @@
             },
             2: {
                 id: 2,
-                name: "private",
+                name: "Private General",
                 status_public: "false"
+                topic: "General Meep",
+                description: "Hey friends Welcome to my Generals!",
                 authorId: [1],
                 userId: [1,2,3],
                 messageId: 
