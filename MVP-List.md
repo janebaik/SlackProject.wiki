@@ -19,12 +19,12 @@ also able to see all features of sites (live chat, channels, direct messages/tea
 * Logged in users are able to create channels that are private and public
 * When creating a channel, User will fill out the name of the channel(mandatory), description of channel(optional), and status of channel (private or public)(mandatory)
 * Each channel will have an info icon that will tell more information about that channel. When the information icon is pressed, a sidebar will indicate to the user information about the channel which is ABOUT: description(option to edit), MEMBERS: member_username, option to add more people. This sidebar will also give the option to leave the channel. 
-* Channels will be able to be destroyed and renamed only by the channel author
+* Channels will be able to be destroyed and renamed only by the channel author --> channels cannot be destroyed and can be renamed by anyone
 * Public channels will be accessible to everyone in their team 
-* Private channels will only be accessible to those who are added 
+* Private channels will only be accessible to those who are added --> meaning private channels aren't searchable
 * User who created the private channel will be able to add users when creating channels and users and author of channel will automatically "join" that channel
 * Users that are members of a channel are allowed to add people to that channel (in which those people will automatically be "joined"). This is true for both private and public 
-* Public channels are searchable
+* Public channels are searchable --> this might be a bonus feature? 
 * _Note: having access and joining a channel is NOT the same thing. User may be able to have 'access' to a channel by searching for public channels but are not able to post until 'joined' _
 ## 4. Live Chat (01/25/2021, 1 day)
 * Users are able to reply to messages, save messages, edit messages, delete messages
